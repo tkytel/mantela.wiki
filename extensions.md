@@ -57,6 +57,7 @@ UUIDv4 や ULID、もっと簡単には `head -c5 /dev/urandom | base32` で得�
 | `"alias"` | 単一の端末に対する転送番号 | `transferTo` 必須 |
 | `"application"` | 対話的な機能を有する自動応答端末 | 呼出番号によって分岐するものを含む |
 | `"cellphone"` | スマホでない携帯電話機 | |
+| `"conference"` | 会議室 | |
 | `"dialphone"` | ダイヤルパルスを用いる固定電話機 | プッシュトーンを送出できるものを除く |
 | `"fax"` | ファクシミリ機です | |
 | `"information"` | 音声による情報提供を目的とした自動応答端末 | |
