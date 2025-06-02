@@ -95,8 +95,6 @@ UUIDv4 や ULID、もっと簡単には `head /dev/urandom | md5sum` で得ら�
 
 ## `image`: 交換局に関連する画像
 
-## `identifier`: 交換局の識別子
-
 `aboutMe` の要素 `image` には、交換局に関連する画像の URI を指定します。
 この要素は **省略可能** な **string** 値です。
 値は URI の形式マッチする必要があります。
