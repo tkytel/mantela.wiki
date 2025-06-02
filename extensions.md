@@ -85,3 +85,52 @@ UUIDv4 や ULID、もっと簡単には `head -c5 /dev/urandom | base32` で得�
 
 他の交換局の端末に転送する場合、転送先の交換局の識別子とその局内の端末の識別子を空白文字で区切って列挙してください。
 例えば、`[ "dd4e1b70-d78a-4114-844a-7d8c2cb3e9c4 PTWC65QE" ]` のように指定できます。
+
+
+## `geolocationCoordinates`: 地球上に設置されている端末の物理的な位置
+
+`aboutMe` の要素 `geolocationCoordinates` には、地球上に設置されている端末の設置されている物理的な位置や高度について指定します。
+この要素は **省略可能** な **object** 値です。
+この要素で示される情報はプライバシーに関わる場合がありますから、注意してください。
+
+指定される値は次の構成要素を持ちます。
+
+<dl>
+<dt><code>latitude</code>: 緯度</dt>
+<dd><p>
+端末の位置の緯度を十進数の角度で指定します。
+この要素は <strong>必須</strong> の <strong>number</strong> 値です。
+指定可能な値の範囲は −90 以上 90 以下です。
+</p></dd>
+<dt><code>longitude</code>: 経度</dt>
+<dd><p>
+端末の位置の経度を十進数の角度で指定します。
+この要素は <strong>必須</strong> の <strong>number</strong> 値です。
+指定可能な値の範囲は −180 以上 180 以下です。
+</p></dd>
+<dt><code>altitude</code>: 高度</dt>
+<dd><p>
+端末の位置の海抜高度をメートル単位で指定します。
+この要素は <strong>省略可能</strong> な <strong>number</strong> 値あるいは <strong>null</strong> 値です。
+</p></dd>
+<dt><code>accuracy</code>: 位置の精度</dt>
+<dd><p>
+端末の位置の経緯度の精度をメートル単位で指定します。
+この要素は <strong>省略可能</strong> な <strong>number</strong> 値です。
+指定可能な値の範囲は 0 以上です。
+</p></dd>
+<dt><code>altitudeAccuracy</code>: 高度の精度</dt>
+<dd><p>
+端末の位置の海抜高度の精度をメートル単位で指定します。
+この要素は <strong>省略可能</strong> な <strong>number</strong> 値あるいは <strong>null</strong> 値です。
+指定可能な値の範囲は 0 以上（<strong>number</strong> 値のときのみ）です。
+</p></dd>
+</dl>
+
+## `image`: 端末に関連する画像
+
+`aboutMe` の要素 `image` には、端末に関連する画像の URI を指定します。
+この要素は **省略可能** な **string** 値です。
+値は URI の形式マッチする必要があります。
+
+URI が表す画像についての要件は Mantela で規定されません。
