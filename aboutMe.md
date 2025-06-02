@@ -88,8 +88,8 @@ UUIDv4 や ULID、もっと簡単には `head /dev/urandom | md5sum` で得ら�
 <dt><code>altitudeAccuracy</code>: 高度の精度</dt>
 <dd><p>
 交換局の位置の海抜高度の精度をメートル単位で指定します。
-この要素は <strong>省略可能<strong> な <strong>number<strong> 値あるいは <strong>null<strong> 値です。
-指定可能な値の範囲は 0 以上（<strong>number<strong> 値のときのみ）です。
+この要素は <strong>省略可能</strong> な <strong>number</strong> 値あるいは <strong>null</strong> 値です。
+指定可能な値の範囲は 0 以上（<strong>number</strong> 値のときのみ）です。
 </p></dd>
 </dl>
 
