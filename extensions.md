@@ -129,7 +129,7 @@ UUIDv4 や ULID、もっと簡単には `head -c5 /dev/urandom | base32` で得�
 
 ## `image`: 端末に関連する画像
 
-`extension` の各要素の要素 `image` には、端末に関連する画像の URI を指定します。
+`extensions` の各要素の要素 `image` には、端末に関連する画像の URI を指定します。
 この要素は **省略可能** な **string** 値です。
 値は URI の形式マッチする必要があります。
 
@@ -137,7 +137,7 @@ URI が表す画像についての要件は Mantela で規定されません。
 
 ## `unavailable`: 端末は利用不可
 
-`extension` の各要素の要素 `unavailable` には、その端末が利用不可能であるかを指定してください。
+`extensions` の各要素の要素 `unavailable` には、その端末が利用不可能であるかを指定してください。
 この要素は **省略可能** な **boolean** 値です。
 
 この値が `true` である場合、その端末は利用不可能であるとマークされます。
