@@ -16,4 +16,4 @@ Mantela.json のための JSON Schema を提供しています。
 
 ## Mantela.json の例
 
-**example.json** を参照してください。
+[`example.json`](https://github.com/tkytel/mantela/blob/main/example.json) を参照してください。
